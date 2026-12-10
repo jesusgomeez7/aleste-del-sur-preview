@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pack de 4 tartas individuales · Aleste del Sur</title>
+  <link rel="icon" href="assets/img/personaje.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Pinyon+Script&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-pagina="tartas">
+  <div id="zona-cabecera"></div>
+
+  <main id="contenido" class="esquema-1">
+    <div class="contenedor" style="padding-top:28px">
+      <nav class="migas" aria-label="Migas de pan"><a href="index.html">Inicio</a> / <a href="coleccion.html?c=packs">Packs</a> / <span aria-current="page">Pack [nombre pendiente]</span></nav>
+
+      <div class="producto">
+        <div class="galeria">
+          <div class="galeria__principal"><div class="foto foto--caramelo"><span>Foto: las 4 tartas individuales del pack</span></div></div>
+          <div class="galeria__miniaturas">
+            <button type="button" aria-current="true" aria-label="Ver foto 1" data-tono="foto--caramelo" data-etiqueta="Foto: las 4 tartas individuales del pack"><div class="foto foto--caramelo"><span></span></div></button>
+            <button type="button" aria-current="false" aria-label="Ver foto 2" data-tono="" data-etiqueta="Foto: tarta individual (sabor 1)"><div class="foto"><span></span></div></button>
+            <button type="button" aria-current="false" aria-label="Ver foto 3" data-tono="foto--naranja" data-etiqueta="Foto: tarta individual (sabor 2)"><div class="foto foto--naranja"><span></span></div></button>
+            <button type="button" aria-current="false" aria-label="Ver foto 4" data-tono="foto--arena" data-etiqueta="Foto: caja del pack"><div class="foto foto--arena"><span></span></div></button>
+          </div>
+        </div>
+
+        <div class="producto__info">
+          <div class="producto__etiquetas"><span class="tarjeta__etiqueta" style="border:1px solid var(--borde)">Packs</span></div>
+          <h1>Pack [nombre pendiente]</h1>
+          <p class="producto__precio">25 € <small>IVA incluido · 4 tartas individuales</small></p>
+          <p class="producto__resumen">Un pack con <strong style="color:var(--marron)">4 tartas individuales</strong>, ideal para probar varios sabores.</p>
+
+          <h2 style="font-family:var(--font-texto);font-size:.95rem;font-weight:600;letter-spacing:0;margin-bottom:12px">Qué incluye</h2>
+          <ul class="sabores">
+            <li><b>1</b>[Sabor 1]</li>
+            <li><b>2</b>[Sabor 2]</li>
+            <li><b>3</b>[Sabor 3]</li>
+            <li><b>4</b>[Sabor 4]</li>
+          </ul>
+          <p style="margin-top:-10px"><span class="nota-preview">sabores = campo editable por pack</span></p>
+
+          <form id="form-producto" onsubmit="return false">
+            <div class="comprar">
+              <div class="cantidad"><button type="button" data-paso="-1" aria-label="Uno menos">−</button><label for="cantidad" class="visually-hidden">Cantidad</label><input id="cantidad" type="number" min="1" value="1" inputmode="numeric"><button type="button" data-paso="1" aria-label="Uno más">+</button></div>
+              <button class="boton boton--ancho" id="btn-anadir" type="button" data-anadir="Pack [nombre pendiente]" data-precio="25" data-variante="4 tartas individuales">Añadir al pedido · 25 €</button>
+            </div>
+          </form>
+
+          <div class="plazos">
+            <strong><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round"/></svg> Plazos de pedido</strong>
+            <ul><li>Pedidos con 48 h de antelación mínima.</li><li>Para el día siguiente, hasta las 14:00.</li><li>En Reyes no hay reparto.</li></ul>
+            <span class="nota-preview">texto editable, pendiente de confirmar con el cliente</span>
+          </div>
+
+          <div class="acordeon" style="margin-top:26px">
+            <details open>
+              <summary>Conservación</summary>
+              <div class="contenido"><div class="datos-conservacion"><div><strong>5–8 °C</strong>Conservar en frío</div><div><strong>7 días</strong>Consumo preferente</div></div></div>
+            </details>
+            <details><summary>Alérgenos</summary><div class="contenido"><p>[Campo editable por producto.]</p></div></details>
+            <details><summary>Recogida y envío</summary><div class="contenido"><p>Recógelo en el obrador o recíbelo con Seur en cualquier punto de España.</p><p><a class="enlace-flecha" href="recogida-envios.html">Más información <span>→</span></a></p></div></details>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="seccion" aria-labelledby="titulo-relacionados">
+      <div class="contenedor">
+        <div class="cabecera-seccion"><h2 id="titulo-relacionados">Otros packs y tartas</h2><a class="enlace-flecha" href="coleccion.html?c=packs">Ver packs <span>→</span></a></div>
+        <div class="rejilla-productos" data-rejilla="relacionados-pack"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="zona-pie"></div>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
