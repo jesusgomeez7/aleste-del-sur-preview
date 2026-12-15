@@ -141,20 +141,15 @@
     <div class="panel__cabecera"><h2>Tu pedido</h2><button class="icono-boton" type="button" data-cerrar aria-label="Cerrar carrito">${ico.cerrar}</button></div>
     <div class="panel__cuerpo" id="carrito-lineas"></div>
     <div class="panel__pie" id="carrito-pie">
-      <div class="plazos" style="margin-bottom:16px">
-        <strong>${ico.reloj} Antes de pedir</strong>
-        <ul><li>Pedidos con 48 h de antelación.</li><li>Para el día siguiente, hasta las 14:00.</li><li>En Reyes no hay reparto.</li></ul>
-        <span class="nota-preview">texto editable, pendiente de confirmar</span>
-      </div>
       <div class="total"><span>Subtotal</span><span id="carrito-total">0 €</span></div>
       <p class="letra-pequena">Envío o recogida en el obrador: lo eliges al tramitar el pedido.</p>
-      <a class="boton boton--ancho" href="#" style="--boton:var(--naranja-tostado);--boton-texto:#FFF8E6">Tramitar pedido</a>
+      <a class="boton boton--ancho" href="#" style="--boton:var(--c-boton);--boton-texto:var(--c-boton-texto)">Tramitar pedido</a>
     </div>
   </aside>
   <div class="velo" data-cerrar></div>`;
 
   const pie = `
-  <footer class="pie esquema-3" role="contentinfo">
+  <footer class="pie esquema-6" role="contentinfo">
     <div class="contenedor">
       <div class="pie__rejilla">
         <div>
@@ -251,7 +246,7 @@
     const cont = $('#carrito-lineas'); if (!cont) return;
     $('#carrito-pie').hidden = n === 0;
     if (!n) {
-      cont.innerHTML = `<div class="carrito-vacio"><img src="assets/img/personaje.png" alt="" width="193" height="264"><h3>Tu pedido está vacío</h3><p style="color:var(--marron-suave)">Nuestra porción se ha ido a buscar tartas. ¿Le acompañas?</p><a class="boton" href="coleccion.html" style="--boton:var(--naranja-tostado);--boton-texto:#FFF8E6">Ver nuestras tartas</a></div>`;
+      cont.innerHTML = `<div class="carrito-vacio"><img src="assets/img/personaje.png" alt="" width="193" height="264"><h3>Tu pedido está vacío</h3><p style="color:var(--c-texto-2)">Nuestra porción se ha ido a buscar tartas. ¿Le acompañas?</p><a class="boton" href="coleccion.html" style="--boton:var(--c-boton);--boton-texto:var(--c-boton-texto)">Ver nuestras tartas</a></div>`;
       return;
     }
     cont.innerHTML = lineas.map((l, i) => `<div class="linea-carrito">
