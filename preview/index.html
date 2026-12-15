@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Pinyon+Script&display=swap">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<body data-pagina="inicio">
+<body class="tema-a" data-pagina="inicio">
   <div id="zona-cabecera"></div>
 
   <main id="contenido">
@@ -18,24 +18,24 @@
     <!-- 1. PORTADA: carrusel de fotos a todo lo ancho (cada diapositiva = foto + frase + un botón) -->
     <section class="portada esquema-1" aria-roledescription="carrusel" aria-label="Portada">
       <div class="portada__pista" id="portada-pista">
-        <div class="portada__diapo es-activa" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
-          <div class="foto portada__foto"><span>Foto: Tarta de Queso Payoyo entera</span></div>
+        <div class="portada__diapo portada__diapo--imagen es-activa" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
+          <div class="foto portada__foto foto--img"><img src="assets/img/ejemplo/portada-1.jpg" alt="Tarta de queso entera con una porción servida" style="object-position:center 42%"></div>
           <div class="contenedor portada__texto">
             <span class="script">Aleste del Sur</span>
             <h1 class="portada__titulo">Tartas de queso de obrador, hechas en Sevilla</h1>
             <a class="boton" href="coleccion.html">Ver nuestras tartas</a>
           </div>
         </div>
-        <div class="portada__diapo" role="group" aria-roledescription="diapositiva" aria-label="2 de 3">
-          <div class="foto foto--arena portada__foto"><span>Foto: Tarta de Torrija</span></div>
+        <div class="portada__diapo portada__diapo--imagen" role="group" aria-roledescription="diapositiva" aria-label="2 de 3">
+          <div class="foto portada__foto foto--img"><img src="assets/img/ejemplo/portada-2.jpg" alt="Porciones de tartas de queso de varios sabores" style="object-position:center 60%"></div>
           <div class="contenedor portada__texto">
             <span class="script">Aleste del Sur</span>
             <h2 class="portada__titulo">Tartas de temporada, solo por un tiempo</h2>
             <a class="boton" href="coleccion.html?c=temporada" tabindex="-1">Ver tartas de temporada</a>
           </div>
         </div>
-        <div class="portada__diapo" role="group" aria-roledescription="diapositiva" aria-label="3 de 3">
-          <div class="foto foto--caramelo portada__foto"><span>Foto: pack de 4 tartas individuales</span></div>
+        <div class="portada__diapo portada__diapo--imagen" role="group" aria-roledescription="diapositiva" aria-label="3 de 3">
+          <div class="foto portada__foto foto--img"><img src="assets/img/ejemplo/portada-3.jpg" alt="Varias personas compartiendo una tarta de queso" style="object-position:center 45%"></div>
           <div class="contenedor portada__texto">
             <span class="script">Aleste del Sur</span>
             <h2 class="portada__titulo">Cuatro tartas individuales en un solo pack</h2>
@@ -71,17 +71,17 @@
           <a class="enlace-flecha" href="coleccion.html">Todas nuestras tartas <span>→</span></a>
         </div>
         <div class="categorias">
-          <a class="categoria revelar" href="coleccion.html?c=clasicas"><div class="foto foto--arena"><span>Foto</span></div><div class="categoria__texto"><div><h3>Clásicas</h3><small>Las de siempre</small></div><span class="categoria__flecha" aria-hidden="true">→</span></div></a>
-          <a class="categoria revelar" data-retraso="1" href="coleccion.html?c=temporada"><div class="foto foto--caramelo"><span>Foto</span></div><div class="categoria__texto"><div><h3>De temporada</h3><small>Según la época</small></div><span class="categoria__flecha" aria-hidden="true">→</span></div></a>
-          <a class="categoria revelar" data-retraso="2" href="coleccion.html?c=especialidades"><div class="foto foto--naranja"><span>Foto</span></div><div class="categoria__texto"><div><h3>Especialidades</h3><small>De la casa</small></div><span class="categoria__flecha" aria-hidden="true">→</span></div></a>
-          <a class="categoria revelar" data-retraso="3" href="coleccion.html?c=packs"><div class="foto foto--chocolate"><span>Foto</span></div><div class="categoria__texto"><div><h3>Packs</h3><small>4 individuales</small></div><span class="categoria__flecha" aria-hidden="true">→</span></div></a>
+          <a class="categoria revelar" href="coleccion.html?c=clasicas"><div class="foto foto--img"><img src="assets/img/ejemplo/cat-clasicas.jpg" alt=""></div><div class="categoria__texto"><div><h3>Clásicas</h3><small>Las de siempre</small></div><span class="categoria__flecha" aria-hidden="true">→</span></div></a>
+          <a class="categoria revelar" data-retraso="1" href="coleccion.html?c=temporada"><div class="foto foto--img"><img src="assets/img/ejemplo/cat-temporada.jpg" alt=""></div><div class="categoria__texto"><div><h3>De temporada</h3><small>Según la época</small></div><span class="categoria__flecha" aria-hidden="true">→</span></div></a>
+          <a class="categoria revelar" data-retraso="2" href="coleccion.html?c=especialidades"><div class="foto foto--img"><img src="assets/img/ejemplo/cat-especialidades.jpg" alt=""></div><div class="categoria__texto"><div><h3>Especialidades</h3><small>De la casa</small></div><span class="categoria__flecha" aria-hidden="true">→</span></div></a>
+          <a class="categoria revelar" data-retraso="3" href="coleccion.html?c=packs"><div class="foto foto--img"><img src="assets/img/ejemplo/cat-packs.jpg" alt=""></div><div class="categoria__texto"><div><h3>Packs</h3><small>4 individuales</small></div><span class="categoria__flecha" aria-hidden="true">→</span></div></a>
         </div>
       </div>
     </section>
 
     <!-- 4. PACKS (texto + foto a sangre) -->
-    <section class="dividida dividida--foto-izq esquema-1" aria-labelledby="titulo-packs">
-      <div class="dividida__foto foto foto--caramelo"><span>Foto: pack de 4 tartas individuales</span></div>
+    <section class="dividida dividida--foto-izq esquema-5" aria-labelledby="titulo-packs">
+      <div class="dividida__foto foto foto--img"><img src="assets/img/ejemplo/packs.jpg" alt="Cuatro porciones de tarta de queso de sabores distintos apiladas"></div>
       <div class="dividida__texto revelar">
         <span class="antetitulo">Packs</span>
         <h2 id="titulo-packs">Cuatro tartas individuales, para probar un poco de todo</h2>
@@ -95,7 +95,7 @@
     </section>
 
     <!-- 5. HISTORIA (texto + foto a sangre) -->
-    <section class="dividida esquema-4" aria-labelledby="titulo-historia">
+    <section class="dividida esquema-1" aria-labelledby="titulo-historia">
       <div class="dividida__texto revelar">
         <span class="antetitulo">Nuestra historia</span>
         <h2 id="titulo-historia" class="visually-hidden">Nuestra historia</h2>
@@ -108,7 +108,7 @@
     </section>
 
     <!-- 6. CÓMO FUNCIONA -->
-    <section class="seccion esquema-1" aria-labelledby="titulo-como">
+    <section class="seccion esquema-3" aria-labelledby="titulo-como">
       <div class="contenedor">
         <div class="cabecera-seccion revelar" style="justify-content:center;text-align:center">
           <div><span class="antetitulo">Cómo funciona</span><h2 id="titulo-como">De nuestro obrador a tu mesa</h2></div>
@@ -116,16 +116,15 @@
         <div class="pasos">
           <div class="paso revelar"><span class="paso__num">01</span><h3>Pide con antelación</h3><p>Elige tu tarta y su tamaño. Las preparamos para tu pedido, por eso necesitamos un poco de margen.</p><p class="letra-pequena">Mínimo 48 h de antelación.</p></div>
           <div class="paso revelar" data-retraso="1"><span class="paso__num">02</span><h3>Recógela en el obrador</h3><p>Av. de Emilio Lemos, 20, 41020 Sevilla</p><p class="letra-pequena">Martes a domingo, de 10:00 a 20:00.</p></div>
-          <div class="paso revelar" data-retraso="2"><span class="paso__num">03</span><h3>O te la enviamos</h3><p>Repartimos con Seur a cualquier punto de España, sin límite de pedidos diarios.</p><p class="letra-pequena">En Reyes no hay reparto.</p></div>
+          <div class="paso revelar" data-retraso="2"><span class="paso__num">03</span><h3>O te la enviamos</h3><p>Repartimos con Seur a cualquier punto de España, sin límite de pedidos diarios.</p></div>
         </div>
-        <div class="franja-plazos revelar"><span>Pedidos para el día siguiente hasta las 14:00</span><span>Conservar entre 5 °C y 8 °C</span><span>Consumo preferente: 7 días</span></div>
-        <p class="centrado" style="text-align:center"><span class="nota-preview">las reglas de 48 h y «día siguiente hasta las 14:00» están pendientes de confirmar</span></p>
+        <div class="franja-plazos revelar"><span>Pedidos con 48 h de antelación</span><span>Conservar entre 5 °C y 8 °C</span><span>Consumo preferente: 7 días</span></div>
       </div>
     </section>
 
     <!-- 7. EMPRESAS (texto + foto a sangre) -->
-    <section class="dividida dividida--foto-izq esquema-3" aria-labelledby="titulo-empresas">
-      <div class="dividida__foto foto foto--chocolate"><span>Foto: tartas en sala o vitrina</span></div>
+    <section class="dividida dividida--foto-izq esquema-2" aria-labelledby="titulo-empresas">
+      <div class="dividida__foto foto foto--img"><img src="assets/img/ejemplo/empresas.jpg" alt="Tarta de queso entera con una porción levantada"></div>
       <div class="dividida__texto revelar">
         <span class="antetitulo">Para profesionales</span>
         <h2 id="titulo-empresas">¿Tienes un restaurante, una tienda o una empresa?</h2>
@@ -164,13 +163,16 @@
           <div><span class="antetitulo">Instagram</span><h2 id="titulo-insta">@aleste_del_sur</h2></div>
           <a class="enlace-flecha" href="https://www.instagram.com/aleste_del_sur/" target="_blank" rel="noopener">Síguenos <span>→</span></a>
         </div>
-        <div class="insta revelar">
-          <div class="foto"><span>Post</span></div><div class="foto foto--naranja"><span>Post</span></div><div class="foto foto--arena"><span>Post</span></div>
-          <div class="foto foto--caramelo"><span>Post</span></div><div class="foto foto--chocolate"><span>Post</span></div><div class="foto"><span>Post</span></div>
+        <div class="reels" role="list">
+          <a class="reel" role="listitem" href="https://www.instagram.com/reel/DgpWNr6oZXs/" target="_blank" rel="noopener"><span class="reel__portada"><img src="assets/img/ejemplo/portada-2.jpg" alt=""><span class="reel__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></span><span class="reel__titulo">[Título del post 1]</span><span class="reel__meta">Reel · Ver en Instagram</span></a>
+          <a class="reel" role="listitem" href="https://www.instagram.com/p/Dg2SYjaIXUV/" target="_blank" rel="noopener"><span class="reel__portada"><img src="assets/img/ejemplo/insta-1.jpg" alt=""></span><span class="reel__titulo">[Título del post 2]</span><span class="reel__meta">Publicación · Ver en Instagram</span></a>
+          <a class="reel" role="listitem" href="https://www.instagram.com/reel/DgkkzrlNsU6/" target="_blank" rel="noopener"><span class="reel__portada"><img src="assets/img/ejemplo/packs.jpg" alt=""><span class="reel__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></span><span class="reel__titulo">[Título del post 3]</span><span class="reel__meta">Reel · Ver en Instagram</span></a>
+          <a class="reel" role="listitem" href="https://www.instagram.com/reel/DgiHLzxIHIG/" target="_blank" rel="noopener"><span class="reel__portada"><img src="assets/img/ejemplo/portada-3.jpg" alt=""><span class="reel__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></span><span class="reel__titulo">[Título del post 4]</span><span class="reel__meta">Reel · Ver en Instagram</span></a>
         </div>
+        <p style="margin-top:18px"><span class="nota-preview">portadas provisionales: faltan las capturas de portada de cada post y su título</span></p>
 
         <div class="visita revelar" style="margin-top:clamp(56px,8vw,96px)">
-          <div class="visita__datos">
+          <div class="visita__datos esquema-2">
             <span class="antetitulo">Visítanos</span>
             <h2 style="font-size:clamp(1.8rem,3vw,2.5rem)">Recoge tu tarta en el obrador</h2>
             <dl>
