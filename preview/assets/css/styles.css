@@ -15,6 +15,7 @@
   --ads-crema: #F2EBB6;
   --ads-amarillo: #F5F196;
   --ads-lima: #EBFF59;
+  --ads-verde-lima: #B8CE0E;        /* verde lima del muñeco del logo */
   --ads-naranja: #FE370E;
   --ads-frambuesa: #FF094E;
   --ads-rosa: #FDA0C8;
@@ -80,6 +81,7 @@
 .esquema-3 { --fondo: var(--c-oscuro); --texto: var(--c-sobre-oscuro); --texto-2: var(--c-sobre-oscuro); --acento: var(--c-sobre-oscuro); --boton: var(--c-deco); --boton-texto: var(--ads-vino); --borde: rgba(255, 240, 220, .22); }
 .esquema-4 { --fondo: var(--c-arena); --texto: var(--c-texto); --texto-2: var(--c-texto-2); --acento: var(--c-accion); --boton: var(--c-texto); --boton-texto: var(--c-fondo); --borde: rgba(56, 2, 17, .18); }
 .esquema-5 { --fondo: var(--c-banda); --texto: var(--ads-vino); --texto-2: var(--ads-vino); --acento: var(--ads-vino); --boton: var(--ads-vino); --boton-texto: var(--c-fondo); --borde: rgba(56, 2, 17, .3); }
+.fondo-lima { --fondo: var(--ads-verde-lima); }
 .esquema-6 { --fondo: var(--c-pie); --texto: var(--c-sobre-oscuro); --texto-2: var(--c-sobre-oscuro); --acento: var(--c-sobre-oscuro); --boton: var(--c-sobre-oscuro); --boton-texto: var(--c-pie); --borde: rgba(255, 240, 220, .22); }
 
 /* En el estilo C el botón frambuesa casi no se distingue sobre rosa: ahí va en vino */
@@ -186,7 +188,7 @@ em.acento { font-style: italic; color: var(--c-deco); font-weight: 400; }
 .aviso-superior span + span::before { content: "·"; margin-right: 28px; opacity: .6; }
 
 /* ---------- Cabecera ---------- */
-.cabecera { position: sticky; top: 0; z-index: 100; background: color-mix(in srgb, var(--c-fondo) 92%, transparent); backdrop-filter: saturate(1.2) blur(10px); border-bottom: 1px solid transparent; transition: border-color var(--transicion), box-shadow var(--transicion); }
+.cabecera { position: sticky; top: 0; z-index: 100; background: var(--ads-amarillo); border-bottom: 1px solid transparent; transition: border-color var(--transicion), box-shadow var(--transicion); }
 .cabecera.con-sombra { border-bottom-color: rgba(127, 50, 30, .12); }
 .cabecera__fila { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 24px; min-height: 88px; }
 .cabecera__logo img { height: 66px; width: auto; transition: height var(--transicion); }
@@ -367,6 +369,7 @@ em.acento { font-style: italic; color: var(--c-deco); font-weight: 400; }
 .franja-plazos { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px 26px; justify-content: center; font-size: .92rem; color: var(--texto-2); }
 .franja-plazos span { display: inline-flex; gap: 8px; align-items: center; }
 .franja-plazos span::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--c-deco); }
+.esquema-5 .franja-plazos span::before { background: var(--ads-vino); }
 
 /* ---------- Empresas ---------- */
 .tipos-negocio { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 2rem; padding: 0; list-style: none; }
@@ -585,7 +588,7 @@ legend { font-weight: 600; margin-bottom: 12px; font-size: .95rem; }
 /* ---------- Fotos reales (ejemplos de Recursos ADS) ---------- */
 .foto--img { background: var(--c-arena); }
 .foto--img::after { display: none; }
-.foto--img > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.foto--img > img, .foto--img > picture > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 /* Portada con foto: velo liso (sin degradado) y texto claro para que se lea */
 .portada__diapo--imagen .portada__foto::before { content: ""; position: absolute; inset: 0; z-index: 1; background: rgba(56, 2, 17, .42); }
 .portada__diapo--imagen .portada__titulo { color: var(--ads-crema); }
@@ -610,3 +613,36 @@ legend { font-weight: 600; margin-bottom: 12px; font-size: .95rem; }
 .campo input, .campo select, .campo textarea { color: var(--c-texto); }
 .visita__datos.esquema-2 { background: var(--fondo); }
 .visita__datos.esquema-2 dt { color: var(--texto-2); }
+
+
+/* Foto pequeña enmarcada sobre fondo de color (para fotos de poca resolución) */
+.foto--enmarcada { background: var(--ads-crema); display: grid; place-items: center; padding: clamp(32px, 6vw, 80px); }
+.foto--enmarcada img { position: static; width: min(100%, 360px); height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; box-shadow: 0 18px 40px rgba(56, 2, 17, .22); transform: rotate(-2deg); }
+
+/* Inicio y páginas del estilo A: las zonas que eran granate pasan a verde lima con texto oscuro */
+.tema-a .esquema-2, .tema-a .esquema-3 { --fondo: var(--ads-verde-lima); --texto: var(--ads-vino); --texto-2: var(--ads-vino); --acento: var(--ads-vino); --boton: var(--ads-vino); --boton-texto: #FFFFFF; --borde: rgba(56, 2, 17, .3); }
+.tema-a .esquema-2 :focus-visible, .tema-a .esquema-3 :focus-visible { outline-color: var(--ads-vino); }
+.tema-a .esquema-2 em.acento, .tema-a .esquema-3 em.acento { color: var(--c-fondo); }
+.tema-a .esquema-2 .lista-check li::before, .tema-a .esquema-3 .lista-check li::before { background-color: var(--ads-vino); }
+.tema-a .esquema-2 .paso, .tema-a .esquema-3 .paso { background: rgba(255, 255, 255, .18); }
+.tema-a .esquema-2 .paso__num, .tema-a .esquema-3 .paso__num { color: var(--ads-vino); }
+.tema-a .esquema-2 .franja-plazos span::before, .tema-a .esquema-3 .franja-plazos span::before { background: var(--ads-vino); }
+
+/* Foto recortada (sin fondo) sobre un color de la marca */
+.foto--img.foto--sobre-color { background: var(--ads-amarillo); }
+
+/* Muñeco y logo de la marca como pegatinas decorativas */
+.con-munecos { position: relative; }
+.muneco-deco { position: absolute; z-index: 1; width: clamp(110px, 12vw, 190px); height: auto; filter: drop-shadow(0 10px 18px rgba(0, 0, 0, .22)); pointer-events: none; }
+.muneco-deco--izq { left: 5%; top: 70px; transform: rotate(-10deg) scaleX(-1); }
+.muneco-deco--der { right: 6%; top: 50px; transform: rotate(8deg); }
+.separador--logo img { width: clamp(200px, 22vw, 300px); height: auto; transform: rotate(-4deg); filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .18)); }
+.pie { position: relative; }
+.pie__muneco { position: absolute; right: 10%; top: -120px; width: clamp(100px, 10vw, 150px); height: auto; transform: rotate(-6deg); pointer-events: none; }
+@media (max-width: 920px) {
+  .con-munecos { padding-top: 120px; }
+  .muneco-deco { width: 76px; top: 22px; }
+  .muneco-deco--izq { left: 2%; }
+  .muneco-deco--der { right: 2%; }
+  .pie__muneco { top: -80px; right: 6%; }
+}

@@ -19,7 +19,7 @@
     <section class="portada esquema-1" aria-roledescription="carrusel" aria-label="Portada">
       <div class="portada__pista" id="portada-pista">
         <div class="portada__diapo portada__diapo--imagen es-activa" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
-          <div class="foto portada__foto foto--img"><img src="assets/img/ejemplo/portada-1.jpg" alt="Tarta de queso entera con una porción servida" style="object-position:center 42%"></div>
+          <div class="foto portada__foto foto--img"><picture><source media="(max-width: 640px)" srcset="assets/img/ejemplo/portada-4.jpg"><img src="assets/img/ejemplo/portada-1.jpg" alt="Tarta de queso entera con una porción servida" style="object-position:center 42%"></picture></div>
           <div class="contenedor portada__texto">
             <span class="script">Aleste del Sur</span>
             <h1 class="portada__titulo">Tartas de queso de obrador, hechas en Sevilla</h1>
@@ -27,7 +27,7 @@
           </div>
         </div>
         <div class="portada__diapo portada__diapo--imagen" role="group" aria-roledescription="diapositiva" aria-label="2 de 3">
-          <div class="foto portada__foto foto--img"><img src="assets/img/ejemplo/portada-2.jpg" alt="Porciones de tartas de queso de varios sabores" style="object-position:center 60%"></div>
+          <div class="foto portada__foto foto--img"><picture><source media="(max-width: 640px)" srcset="assets/img/ejemplo/portada-5.jpg"><img src="assets/img/ejemplo/portada-2.jpg" alt="Porciones de tartas de queso de varios sabores" style="object-position:center 60%"></picture></div>
           <div class="contenedor portada__texto">
             <span class="script">Aleste del Sur</span>
             <h2 class="portada__titulo">Tartas de temporada, solo por un tiempo</h2>
@@ -35,7 +35,7 @@
           </div>
         </div>
         <div class="portada__diapo portada__diapo--imagen" role="group" aria-roledescription="diapositiva" aria-label="3 de 3">
-          <div class="foto portada__foto foto--img"><img src="assets/img/ejemplo/portada-3.jpg" alt="Varias personas compartiendo una tarta de queso" style="object-position:center 45%"></div>
+          <div class="foto portada__foto foto--img"><picture><source media="(max-width: 640px)" srcset="assets/img/ejemplo/portada-6.jpg"><img src="assets/img/ejemplo/portada-3.jpg" alt="Varias personas compartiendo una tarta de queso" style="object-position:center 45%"></picture></div>
           <div class="contenedor portada__texto">
             <span class="script">Aleste del Sur</span>
             <h2 class="portada__titulo">Cuatro tartas individuales en un solo pack</h2>
@@ -81,7 +81,7 @@
 
     <!-- 4. PACKS (texto + foto a sangre) -->
     <section class="dividida dividida--foto-izq esquema-5" aria-labelledby="titulo-packs">
-      <div class="dividida__foto foto foto--img"><img src="assets/img/ejemplo/packs.jpg" alt="Cuatro porciones de tarta de queso de sabores distintos apiladas"></div>
+      <div class="dividida__foto foto foto--img foto--sobre-color"><img src="assets/img/ejemplo/packs-recorte.webp" alt="Cuatro porciones de tarta de queso de sabores distintos apiladas"></div>
       <div class="dividida__texto revelar">
         <span class="antetitulo">Packs</span>
         <h2 id="titulo-packs">Cuatro tartas individuales, para probar un poco de todo</h2>
@@ -104,11 +104,13 @@
         <div class="firma"><span class="script">Francisco José &amp; Amelia</span></div>
         <a class="enlace-flecha" href="sobre-nosotros.html">Conócenos <span>→</span></a>
       </div>
-      <div class="dividida__foto foto foto--naranja"><span>Foto: Francisco José y Amelia en el obrador</span></div>
+      <div class="dividida__foto foto foto--img"><img src="assets/img/ejemplo/historia.jpg" alt="Porción de tarta de queso con caramelo"></div>
     </section>
 
     <!-- 6. CÓMO FUNCIONA -->
-    <section class="seccion esquema-3" aria-labelledby="titulo-como">
+    <section class="seccion esquema-5 fondo-lima con-munecos" aria-labelledby="titulo-como">
+      <img class="muneco-deco muneco-deco--izq" src="assets/img/muneco-contorno.webp" alt="" aria-hidden="true">
+      <img class="muneco-deco muneco-deco--der" src="assets/img/muneco-relleno.webp" alt="" aria-hidden="true">
       <div class="contenedor">
         <div class="cabecera-seccion revelar" style="justify-content:center;text-align:center">
           <div><span class="antetitulo">Cómo funciona</span><h2 id="titulo-como">De nuestro obrador a tu mesa</h2></div>
@@ -123,7 +125,7 @@
     </section>
 
     <!-- 7. EMPRESAS (texto + foto a sangre) -->
-    <section class="dividida dividida--foto-izq esquema-2" aria-labelledby="titulo-empresas">
+    <section class="dividida dividida--foto-izq esquema-5" aria-labelledby="titulo-empresas">
       <div class="dividida__foto foto foto--img"><img src="assets/img/ejemplo/empresas.jpg" alt="Tarta de queso entera con una porción levantada"></div>
       <div class="dividida__texto revelar">
         <span class="antetitulo">Para profesionales</span>
@@ -158,7 +160,7 @@
     <!-- 9. INSTAGRAM + VISITA -->
     <section class="seccion esquema-1" aria-labelledby="titulo-insta" style="padding-top:0">
       <div class="contenedor">
-        <div class="separador" aria-hidden="true"><img src="assets/img/personaje.png" alt="" width="193" height="264"></div>
+        <div class="separador separador--logo" aria-hidden="true"><img src="assets/img/ads-pegatina.webp" alt="" width="600" height="265"></div>
         <div class="cabecera-seccion revelar" style="margin-top:56px">
           <div><span class="antetitulo">Instagram</span><h2 id="titulo-insta">@aleste_del_sur</h2></div>
           <a class="enlace-flecha" href="https://www.instagram.com/aleste_del_sur/" target="_blank" rel="noopener">Síguenos <span>→</span></a>

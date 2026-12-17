@@ -150,6 +150,7 @@
 
   const pie = `
   <footer class="pie esquema-6" role="contentinfo">
+    <img class="pie__muneco" src="assets/img/muneco-relleno.webp" alt="" aria-hidden="true">
     <div class="contenedor">
       <div class="pie__rejilla">
         <div>
