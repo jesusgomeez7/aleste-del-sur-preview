@@ -646,3 +646,30 @@ legend { font-weight: 600; margin-bottom: 12px; font-size: .95rem; }
   .muneco-deco--der { right: 2%; }
   .pie__muneco { top: -80px; right: 6%; }
 }
+
+/* Recuadros 01 02 03 de "Cómo funciona" en el amarillo de la cabecera */
+.fondo-lima .paso { background: var(--ads-amarillo); border-color: rgba(56, 2, 17, .12); }
+
+/* Pastillas Empresas / Restaurantes / Tiendas en el amarillo de la cabecera */
+.tipos-negocio li { background: var(--ads-amarillo); color: var(--ads-vino); border-color: var(--ads-amarillo); font-weight: 500; }
+
+/* Firma con la letra de las frases de marca: Calligraphy con el trazo engordado */
+.firma--pegatina svg { display: block; width: min(100%, 360px); height: auto; overflow: visible; transform: rotate(-3deg); }
+.firma--pegatina text { font-family: var(--font-script); font-size: 76px; }
+.firma__fondo { fill: #182E1C; stroke: #182E1C; stroke-width: 34px; stroke-linejoin: round; stroke-linecap: round; }
+.firma__letra { fill: #F4B5B5; stroke: #F4B5B5; stroke-width: 3.5px; stroke-linejoin: round; }
+
+/* Frase "Un trozo de Sevilla" (pegatina) */
+.separador__grupo { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.frase-trozo { width: clamp(200px, 20vw, 260px); height: auto; transform: rotate(-3deg); filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .15)); }
+.separador--logo .frase-trozo { transform: rotate(-3deg); filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .15)); }
+.frase-trozo--texto { display: block; width: clamp(220px, 30vw, 340px); margin: 1.8rem 0 1.4rem; }
+
+/* Chorreo de la marca entre secciones (forma sacada del grafismo de ADS) */
+.con-chorreo { position: relative; }
+.chorreo { position: absolute; left: 0; right: 0; z-index: 3; height: clamp(80px, 10vw, 150px); background-repeat: repeat-x; background-position: left top; background-size: auto 100%; pointer-events: none; }
+.chorreo--debajo { top: calc(100% - 1px); background-image: url(../img/chorreo-rosa.png); }
+.chorreo--blanco { top: -1px; background-image: url(../img/chorreo-blanco.png); }
+
+.cabecera-pagina.con-chorreo + * { padding-top: clamp(70px, 9vw, 130px); }
+.seccion.con-chorreo { padding-top: clamp(130px, 15vw, 220px); }

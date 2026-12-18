@@ -19,7 +19,7 @@
     <section class="portada esquema-1" aria-roledescription="carrusel" aria-label="Portada">
       <div class="portada__pista" id="portada-pista">
         <div class="portada__diapo portada__diapo--imagen es-activa" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
-          <div class="foto portada__foto foto--img"><picture><source media="(max-width: 640px)" srcset="assets/img/ejemplo/portada-4.jpg"><img src="assets/img/ejemplo/portada-1.jpg" alt="Tarta de queso entera con una porción servida" style="object-position:center 42%"></picture></div>
+          <div class="foto portada__foto foto--img"><picture><source media="(max-width: 640px)" srcset="assets/img/ejemplo/portada-4-animada.webp"><img src="assets/img/ejemplo/portada-1.jpg" alt="Tarta de queso entera con una porción servida" style="object-position:center 42%"></picture></div>
           <div class="contenedor portada__texto">
             <span class="script">Aleste del Sur</span>
             <h1 class="portada__titulo">Tartas de queso de obrador, hechas en Sevilla</h1>
@@ -64,7 +64,8 @@
     </section>
 
     <!-- 3. CATEGORÍAS -->
-    <section class="seccion esquema-2" aria-labelledby="titulo-categorias">
+    <section class="seccion esquema-2 con-chorreo" aria-labelledby="titulo-categorias">
+      <span class="chorreo chorreo--blanco" aria-hidden="true"></span>
       <div class="contenedor">
         <div class="cabecera-seccion revelar">
           <div><span class="antetitulo">Explora</span><h2 id="titulo-categorias">Elige por categoría</h2></div>
@@ -81,7 +82,7 @@
 
     <!-- 4. PACKS (texto + foto a sangre) -->
     <section class="dividida dividida--foto-izq esquema-5" aria-labelledby="titulo-packs">
-      <div class="dividida__foto foto foto--img foto--sobre-color"><img src="assets/img/ejemplo/packs-recorte.webp" alt="Cuatro porciones de tarta de queso de sabores distintos apiladas"></div>
+      <div class="dividida__foto foto foto--img"><img src="assets/img/ejemplo/packs-caja.jpg" alt="Caja con cuatro tartas de queso individuales de sabores distintos"></div>
       <div class="dividida__texto revelar">
         <span class="antetitulo">Packs</span>
         <h2 id="titulo-packs">Cuatro tartas individuales, para probar un poco de todo</h2>
@@ -100,8 +101,8 @@
         <span class="antetitulo">Nuestra historia</span>
         <h2 id="titulo-historia" class="visually-hidden">Nuestra historia</h2>
         <blockquote>Toda una vida en la hostelería nos trajo hasta aquí: a nuestro propio obrador, en Sevilla</blockquote>
-        <p class="entradilla">Somos Francisco José y Amelia. Hemos aprendido el oficio trabajando, de forma profesional y autodidacta, hasta dar el paso de montar nuestro obrador.</p>
-        <div class="firma"><span class="script">Francisco José &amp; Amelia</span></div>
+        <p class="entradilla">Somos Paco y Amelia. Hemos aprendido el oficio trabajando, de forma profesional y autodidacta, hasta dar el paso de montar nuestro obrador.</p>
+        <div class="firma firma--pegatina"><svg viewBox="0 0 520 150" role="img" aria-label="Paco y Amelia"><text class="firma__fondo" x="34" y="98">Paco &amp; Amelia</text><text class="firma__letra" x="34" y="98">Paco &amp; Amelia</text></svg></div>
         <a class="enlace-flecha" href="sobre-nosotros.html">Conócenos <span>→</span></a>
       </div>
       <div class="dividida__foto foto foto--img"><img src="assets/img/ejemplo/historia.jpg" alt="Porción de tarta de queso con caramelo"></div>
@@ -160,7 +161,7 @@
     <!-- 9. INSTAGRAM + VISITA -->
     <section class="seccion esquema-1" aria-labelledby="titulo-insta" style="padding-top:0">
       <div class="contenedor">
-        <div class="separador separador--logo" aria-hidden="true"><img src="assets/img/ads-pegatina.webp" alt="" width="600" height="265"></div>
+        <div class="separador separador--logo"><div class="separador__grupo"><img src="assets/img/ads-pegatina.webp" alt="" aria-hidden="true" width="600" height="265"><img class="frase-trozo" src="assets/img/frase-trozo-de-sevilla.webp" alt="Un trozo de Sevilla" width="900" height="192"></div></div>
         <div class="cabecera-seccion revelar" style="margin-top:56px">
           <div><span class="antetitulo">Instagram</span><h2 id="titulo-insta">@aleste_del_sur</h2></div>
           <a class="enlace-flecha" href="https://www.instagram.com/aleste_del_sur/" target="_blank" rel="noopener">Síguenos <span>→</span></a>
